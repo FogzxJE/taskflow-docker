@@ -1,0 +1,1 @@
+-- Logic moved to PHP to avoid dependency issues during startup
